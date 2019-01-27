@@ -17,7 +17,7 @@
 | No | https://github.com/ValveSoftware/halflife/issues/1857 | Need to take a look at a WON build to figure this out, probably a simple fix though |
 | No | https://github.com/ValveSoftware/halflife/issues/1858 | The server is probably networking the EF_BRIGHTFIELD flag for players, filtering this out should stop other players from seeing it |
 | Yes | https://github.com/ValveSoftware/halflife/issues/1076 | Probably a simple fix, the weapons code has pretty messy ammo checking going on in general. Already fixed in the Half-Life SDK |
-| No | https://github.com/ValveSoftware/halflife/issues/1243 | Not a code bug, missing titles.txt entry though i doubt there was supposed to be a title here at all | 
+| Yes | https://github.com/ValveSoftware/halflife/issues/1243 | Not a code bug, missing titles.txt entry though i doubt there was supposed to be a title here at all | 
 | No | https://github.com/ValveSoftware/halflife/issues/1047 | Add a Y offset to avoid this, probably needs to be calculated based on sprite size |
 | Yes | https://github.com/ValveSoftware/halflife/issues/1025 | |
 | Yes | https://github.com/ValveSoftware/halflife/issues/2090 | |
