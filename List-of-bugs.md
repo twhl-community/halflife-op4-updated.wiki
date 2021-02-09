@@ -6,7 +6,7 @@
 | No | https://github.com/ValveSoftware/halflife/issues/1589 | Going to need to compare sdk with op4 for this |
 | Yes | https://github.com/ValveSoftware/halflife/issues/1042 | |
 | No | https://github.com/ValveSoftware/halflife/issues/1256 | Probably nodes that can't connect like they do with doors |
-| No | https://github.com/ValveSoftware/halflife/issues/966 | Rework auto aim code to always check if aim needs updating, force centered aim values for this test |
+| Yes | https://github.com/ValveSoftware/halflife/issues/966 | Rework auto aim code to always check if aim needs updating, force centered aim values for this test |
 | No | https://github.com/ValveSoftware/halflife/issues/949 | Need to know what this looked like, probably HUD_PRINTNOTIFY though |
 | No | https://github.com/ValveSoftware/halflife/issues/939 | Looks like a problem with r_dynamic, or lightmap texture mixing/uploading not working properly |
 | No | https://github.com/ValveSoftware/halflife/issues/912 | impossible to fix without adding new attachments to models |
