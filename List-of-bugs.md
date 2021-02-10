@@ -14,7 +14,7 @@
 | Yes | https://github.com/ValveSoftware/halflife/issues/847 | Fixed, shock roach animates properly and does not block regen while holding secondary fire |
 | No | https://github.com/ValveSoftware/halflife/issues/968 | Sounds like an issue with server framerate causing elevators to move too much to get into final position, causing clipping issues with any objects standing on them, no easy fix
 | No | https://github.com/ValveSoftware/halflife/issues/1279 | Rework the scoreboard code with larger buffers i guess
-| No | https://github.com/ValveSoftware/halflife/issues/1857 | Need to take a look at a WON build to figure this out, probably a simple fix though |
+| Yes | https://github.com/ValveSoftware/halflife/issues/1857 | Need to take a look at a WON build to figure this out, probably a simple fix though |
 | No | https://github.com/ValveSoftware/halflife/issues/1858 | The server is probably networking the EF_BRIGHTFIELD flag for players, filtering this out should stop other players from seeing it |
 | Yes | https://github.com/ValveSoftware/halflife/issues/1076 | Probably a simple fix, the weapons code has pretty messy ammo checking going on in general. Already fixed in the Half-Life SDK |
 | Yes | https://github.com/ValveSoftware/halflife/issues/1243 | Not a code bug, missing titles.txt entry though i doubt there was supposed to be a title here at all | 
