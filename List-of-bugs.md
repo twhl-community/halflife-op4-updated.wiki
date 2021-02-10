@@ -10,7 +10,7 @@
 | No | https://github.com/ValveSoftware/halflife/issues/949 | Need to know what this looked like, probably HUD_PRINTNOTIFY though |
 | No | https://github.com/ValveSoftware/halflife/issues/939 | Looks like a problem with r_dynamic, or lightmap texture mixing/uploading not working properly |
 | No | https://github.com/ValveSoftware/halflife/issues/912 | impossible to fix without adding new attachments to models |
-| No | https://github.com/ValveSoftware/halflife/issues/856 | Could maybe let the client predict alt fire properly, assuming sdk does it wrong as well |
+| Yes | https://github.com/ValveSoftware/halflife/issues/856 | Could maybe let the client predict alt fire properly, assuming sdk does it wrong as well |
 | Yes | https://github.com/ValveSoftware/halflife/issues/847 | Fixed, shock roach animates properly and does not block regen while holding secondary fire |
 | No | https://github.com/ValveSoftware/halflife/issues/968 | Sounds like an issue with server framerate causing elevators to move too much to get into final position, causing clipping issues with any objects standing on them, no easy fix
 | No | https://github.com/ValveSoftware/halflife/issues/1279 | Rework the scoreboard code with larger buffers i guess
