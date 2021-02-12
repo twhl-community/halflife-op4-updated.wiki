@@ -12,6 +12,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * https://github.com/ValveSoftware/halflife/issues/1025: Same as 1857, physics code was replaced
 * https://github.com/ValveSoftware/halflife/issues/2090: Uses correct animations now
 * https://github.com/ValveSoftware/halflife/issues/3036: Uses the correct filenames now (Thanks hammermaps)
+* https://github.com/ValveSoftware/halflife/issues/3037: Fixed in the prebuilt version
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1587: Op4 checks if you're on a CTF team before letting you kill yourself
