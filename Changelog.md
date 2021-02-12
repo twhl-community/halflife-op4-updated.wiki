@@ -13,6 +13,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * https://github.com/ValveSoftware/halflife/issues/2090: Uses correct animations now
 * https://github.com/ValveSoftware/halflife/issues/3036: Uses the correct filenames now (Thanks hammermaps)
 * https://github.com/ValveSoftware/halflife/issues/3037: Fixed in the prebuilt version
+* https://github.com/ValveSoftware/halflife/issues/3038: All data is saved and an EHANDLE is used for the sprite
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1587: Op4 checks if you're on a CTF team before letting you kill yourself
