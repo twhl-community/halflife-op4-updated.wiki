@@ -17,9 +17,9 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * https://github.com/ValveSoftware/halflife/issues/3038: All data is saved and an EHANDLE is used for the sprite
 * https://github.com/ValveSoftware/halflife/issues/3041: Duplicate sounds have been disabled
 * https://github.com/ValveSoftware/halflife/issues/3042: Animation constants are defined properly
+* https://github.com/ValveSoftware/halflife/issues/1587: ClientKill only checks if you're in a team if the gamemode is CTF
 
 Not fixed:
-* https://github.com/ValveSoftware/halflife/issues/1587: Op4 checks if you're on a CTF team before letting you kill yourself
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
 * https://github.com/ValveSoftware/halflife/issues/1256: Probably nodes that can't connect like they do with doors
 * https://github.com/ValveSoftware/halflife/issues/949: Need to know what this looked like, probably HUD_PRINTNOTIFY though
