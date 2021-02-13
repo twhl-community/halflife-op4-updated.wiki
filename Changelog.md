@@ -15,6 +15,8 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * https://github.com/ValveSoftware/halflife/issues/3037: Fixed in the prebuilt version
 * https://github.com/ValveSoftware/halflife/issues/3039: Fixed in the prebuilt version
 * https://github.com/ValveSoftware/halflife/issues/3038: All data is saved and an EHANDLE is used for the sprite
+* https://github.com/ValveSoftware/halflife/issues/3041: Duplicate sounds have been disabled
+* https://github.com/ValveSoftware/halflife/issues/3042: Animation constants are defined properly
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1587: Op4 checks if you're on a CTF team before letting you kill yourself
