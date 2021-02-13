@@ -24,10 +24,12 @@ Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
 * https://github.com/ValveSoftware/halflife/issues/1256: Probably nodes that can't connect like they do with doors
 * https://github.com/ValveSoftware/halflife/issues/949: Need to know what this looked like, probably HUD_PRINTNOTIFY though
-* https://github.com/ValveSoftware/halflife/issues/939: Looks like a problem with r_dynamic, or lightmap texture mixing/uploading not working properly
-* https://github.com/ValveSoftware/halflife/issues/912: impossible to fix without adding new attachments to models
-* https://github.com/ValveSoftware/halflife/issues/968: Sounds like an issue with server framerate causing elevators to move too much to get into final position, causing clipping issues with any objects standing on them, no easy fix
 * https://github.com/ValveSoftware/halflife/issues/1279: Rework the scoreboard code with larger buffers i guess
 * https://github.com/ValveSoftware/halflife/issues/1858: The server is probably networking the EF_BRIGHTFIELD flag for players, filtering this out should stop other players from seeing it
 * https://github.com/ValveSoftware/halflife/issues/1047: Add a Y offset to avoid this, probably needs to be calculated based on sprite size
 * https://github.com/ValveSoftware/halflife/issues/851
+
+Can't be fixed:
+* https://github.com/ValveSoftware/halflife/issues/939: Looks like a problem with r_dynamic, or lightmap texture mixing/uploading not working properly
+* https://github.com/ValveSoftware/halflife/issues/912: impossible to fix without adding new attachments to models
+* https://github.com/ValveSoftware/halflife/issues/968: Sounds like an issue with server framerate causing elevators to move too much to get into final position, causing clipping issues with any objects standing on them, no easy fix
