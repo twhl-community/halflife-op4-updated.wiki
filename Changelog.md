@@ -19,6 +19,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * https://github.com/ValveSoftware/halflife/issues/3041: Duplicate sounds have been disabled
 * https://github.com/ValveSoftware/halflife/issues/3042: Animation constants are defined properly
 * https://github.com/ValveSoftware/halflife/issues/1587: ClientKill only checks if you're in a team if the gamemode is CTF
+* https://github.com/ValveSoftware/halflife/issues/2897: Spectators can no longer select characters
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
