@@ -27,7 +27,6 @@ Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/949: Need to know what this looked like, probably HUD_PRINTNOTIFY though
 * https://github.com/ValveSoftware/halflife/issues/1279: Rework the scoreboard code with larger buffers i guess
 * https://github.com/ValveSoftware/halflife/issues/1858: The server is probably networking the EF_BRIGHTFIELD flag for players, filtering this out should stop other players from seeing it
-* https://github.com/ValveSoftware/halflife/issues/1047: Add a Y offset to avoid this, probably needs to be calculated based on sprite size
 * https://github.com/ValveSoftware/halflife/issues/851
 
 Can't be fixed:
