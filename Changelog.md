@@ -22,13 +22,13 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * https://github.com/ValveSoftware/halflife/issues/2897: Spectators can no longer select characters
 * https://github.com/ValveSoftware/halflife/issues/3044: All uses of pev->fov in the sniper rifle class have been removed
 * https://github.com/ValveSoftware/halflife/issues/3045: m_fInZoom has been replaced with m_pPlayer->m_iFOV
+* Don't send EF_BRIGHTLIGHT effect flag for players to prevent nvg from lighting things up for everybody (NEEDS PUBLIC TESTING) (halflife issue [[#1858|https://github.com/ValveSoftware/halflife/issues/1858]])
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
 * https://github.com/ValveSoftware/halflife/issues/1256: Probably nodes that can't connect like they do with doors
 * https://github.com/ValveSoftware/halflife/issues/949: Need to know what this looked like, probably HUD_PRINTNOTIFY though
 * https://github.com/ValveSoftware/halflife/issues/1279: Rework the scoreboard code with larger buffers i guess
-* https://github.com/ValveSoftware/halflife/issues/1858: The server is probably networking the EF_BRIGHTFIELD flag for players, filtering this out should stop other players from seeing it
 
 Can't be fixed:
 * https://github.com/ValveSoftware/halflife/issues/939: Looks like a problem with r_dynamic, or lightmap texture mixing/uploading not working properly
