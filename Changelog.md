@@ -26,7 +26,8 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * Fixed Voltigore not saving its charge beams (halflife issue [[#3049|https://github.com/ValveSoftware/halflife/issues/3049]])
 * Fixed Voltigore not saving its charged bolt attack correctly (halflife issue [[#3050|https://github.com/ValveSoftware/halflife/issues/3050]])
 * Play CTF backpack powerup sound at same volume for all weapons (halflife issue [[#3051|https://github.com/ValveSoftware/halflife/issues/3051]])
-* Fix repel entities precaching & spawning wrong entities (halflife issue [[#3052|https://github.com/ValveSoftware/halflife/issues/3052]])
+* Fixed repel entities precaching & spawning wrong entities (halflife issue [[#3052|https://github.com/ValveSoftware/halflife/issues/3052]])
+* Fixed Pit Drone not using third alert sound (halflife issue [[#3053|https://github.com/ValveSoftware/halflife/issues/3053]])
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
