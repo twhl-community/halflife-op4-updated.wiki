@@ -29,6 +29,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * Fixed repel entities precaching & spawning wrong entities (halflife issue [[#3052|https://github.com/ValveSoftware/halflife/issues/3052]])
 * Fixed Pit Drone not using third alert sound (halflife issue [[#3053|https://github.com/ValveSoftware/halflife/issues/3053]])
 * Fixed ropes leaking memory (halflife issue [[#3054|https://github.com/ValveSoftware/halflife/issues/3054]])
+* Fixed chainsaw Pipe wrench and Knife (halflife issue [[#2590|https://github.com/ValveSoftware/halflife/issues/2590]])
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
