@@ -2,6 +2,8 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ## Changes
 
+All changes from Half-Life Updated up until Beta 4 are included: https://github.com/Solokiller/halflife-updated/wiki/Changelog
+
 ### General
 
 * Fixed not being able to commit suicide using the `kill` command when not in a CTF team (halflife issue [[#1587|https://github.com/ValveSoftware/halflife/issues/1587]])
