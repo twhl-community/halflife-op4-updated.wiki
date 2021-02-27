@@ -10,6 +10,7 @@ All changes from Half-Life Updated up until Beta 4 are included: https://github.
 * Fixed spectators being able to choose characters and subsequently interact with flags and some other items (halflife issue [[#2897|https://github.com/ValveSoftware/halflife/issues/2897]])
 * Don't send `EF_BRIGHTLIGHT` effect flag for players to prevent night vision goggles from lighting things up for everybody (NEEDS PUBLIC TESTING) (halflife issue [[#1858|https://github.com/ValveSoftware/halflife/issues/1858]])
 * Fixed ropes leaking memory (halflife issue [[#3054|https://github.com/ValveSoftware/halflife/issues/3054]])
+* Fixed CBaseEntity::Instance(entvars_t*) crashing the game if given a null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
 
 ### Weapons
 
@@ -19,7 +20,7 @@ All changes from Half-Life Updated up until Beta 4 are included: https://github.
 * Fixed Glock being able to reload when full (actually caused by outdated code noted by #856) (halflife issue [[#1076|https://github.com/ValveSoftware/halflife/issues/1076]])
 * Fixed Shock Rifle only using idle animations when holding down secondary attack key and ammo regen being blocked by doing so (halflife issue [[#847|https://github.com/ValveSoftware/halflife/issues/847]])
 * Fixed barnacle grapple playing ladder sounds (halflife issue [[#1025|https://github.com/ValveSoftware/halflife/issues/1025]])
-* Fixed spore grenades not saving properly, causing some of them to bounce around forever after loading a save game (halflife issue [[#https://github.com/ValveSoftware/halflife/issues/3038|https://github.com/ValveSoftware/halflife/issues/3038]])
+* Fixed spore grenades not saving properly, causing some of them to bounce around forever after loading a save game (halflife issue [[#3038|https://github.com/ValveSoftware/halflife/issues/3038]])
 * Fixed Pipe Wrench playing miss sounds multiple times (halflife issue [[#3041|https://github.com/ValveSoftware/halflife/issues/3041]])
 * Fixed Pipe Wrench playing the wrong animations for primary attacks (halflife issue [[#3042|https://github.com/ValveSoftware/halflife/issues/3042]])
 * Play CTF backpack powerup sound at same volume for all weapons (halflife issue [[#3051|https://github.com/ValveSoftware/halflife/issues/3051]])
