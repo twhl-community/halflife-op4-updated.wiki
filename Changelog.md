@@ -2,32 +2,45 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ## Changes
 
+### General
+
+* Fixed not being able to commit suicide using the `kill` command when not in a CTF team (halflife issue [[#1587|https://github.com/ValveSoftware/halflife/issues/1587]])
+* Fixed spectators being able to choose characters and subsequently interact with flags and some other items (halflife issue [[#2897|https://github.com/ValveSoftware/halflife/issues/2897]])
+* Don't send `EF_BRIGHTLIGHT` effect flag for players to prevent night vision goggles from lighting things up for everybody (NEEDS PUBLIC TESTING) (halflife issue [[#1858|https://github.com/ValveSoftware/halflife/issues/1858]])
+* Fixed ropes leaking memory (halflife issue [[#3054|https://github.com/ValveSoftware/halflife/issues/3054]])
+
+### Weapons
+
+* Fixed bugs causing zoomed in weapons to restore player state incorrectly (halflife issues [[#3044|https://github.com/ValveSoftware/halflife/issues/3044]] and [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
 * Fixed Desert Eagle using wrong time base for underwater attack check (halflife issue [[#1042|https://github.com/ValveSoftware/halflife/issues/1042]])
 * Fixed Glock using old pre-SDK 2.0 code which broke some prediction functionality (halflife issue [[#856|https://github.com/ValveSoftware/halflife/issues/856]])
 * Fixed Glock being able to reload when full (actually caused by outdated code noted by #856) (halflife issue [[#1076|https://github.com/ValveSoftware/halflife/issues/1076]])
 * Fixed Shock Rifle only using idle animations when holding down secondary attack key and ammo regen being blocked by doing so (halflife issue [[#847|https://github.com/ValveSoftware/halflife/issues/847]])
-* Fixed Long Jump powerup not working (timeleft issue not fixed) (halflife issue [[#1857|https://github.com/ValveSoftware/halflife/issues/1857]])
 * Fixed barnacle grapple playing ladder sounds (halflife issue [[#1025|https://github.com/ValveSoftware/halflife/issues/1025]])
-* Fixed "Temporal paradox" Xen map displaying a map title (halflife issue [[#963|https://github.com/ValveSoftware/halflife/issues/963]])
-* Fixed friendly grunts using wrong death sound filenames (thanks hammermaps) (halflife issue [[#3036|https://github.com/ValveSoftware/halflife/issues/3036]])
-* Fixed Shock Troopers not playing death sounds (halflife issue [[#3037|https://github.com/ValveSoftware/halflife/issues/3037]])
-* Fixed Voltigores not playing death sounds (halflife issue [[#3039|https://github.com/ValveSoftware/halflife/issues/3039]])
-* Fixed Pit Worm's Nest boss death script unlocking the bridge too soon, which could cause players to get stuck with no way to progress (halflife issue [[#3043|https://github.com/ValveSoftware/halflife/issues/3043]])
 * Fixed spore grenades not saving properly, causing some of them to bounce around forever after loading a save game (halflife issue [[#https://github.com/ValveSoftware/halflife/issues/3038|https://github.com/ValveSoftware/halflife/issues/3038]])
 * Fixed Pipe Wrench playing miss sounds multiple times (halflife issue [[#3041|https://github.com/ValveSoftware/halflife/issues/3041]])
 * Fixed Pipe Wrench playing the wrong animations for primary attacks (halflife issue [[#3042|https://github.com/ValveSoftware/halflife/issues/3042]])
-* Fixed not being able to commit suicide using the `kill` command when not in a CTF team (halflife issue [[#1587|https://github.com/ValveSoftware/halflife/issues/1587]])
-* Fixed spectators being able to choose characters and subsequently interact with flags and some other items (halflife issue [[#2897|https://github.com/ValveSoftware/halflife/issues/2897]])
-* Fixed bugs causing zoomed in weapons to restore player state incorrectly (halflife issues [[#3044|https://github.com/ValveSoftware/halflife/issues/3044]] and [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
-* Don't send EF_BRIGHTLIGHT effect flag for players to prevent nvg from lighting things up for everybody (NEEDS PUBLIC TESTING) (halflife issue [[#1858|https://github.com/ValveSoftware/halflife/issues/1858]])
-* Fixed Voltigore not saving its charge beams (halflife issue [[#3049|https://github.com/ValveSoftware/halflife/issues/3049]])
-* Fixed Voltigore not saving its charged bolt attack correctly (halflife issue [[#3050|https://github.com/ValveSoftware/halflife/issues/3050]])
 * Play CTF backpack powerup sound at same volume for all weapons (halflife issue [[#3051|https://github.com/ValveSoftware/halflife/issues/3051]])
-* Fixed repel entities precaching & spawning wrong entities (halflife issue [[#3052|https://github.com/ValveSoftware/halflife/issues/3052]])
-* Fixed Pit Drone not using third alert sound (halflife issue [[#3053|https://github.com/ValveSoftware/halflife/issues/3053]])
-* Fixed ropes leaking memory (halflife issue [[#3054|https://github.com/ValveSoftware/halflife/issues/3054]])
 * Fixed chainsaw Pipe wrench and Knife (halflife issue [[#2590|https://github.com/ValveSoftware/halflife/issues/2590]])
 * Fixed Knife and Pipe Wrench using wrong time base for swing think (halflife issue [[#2296|https://github.com/ValveSoftware/halflife/issues/2296]])
+
+### Items
+
+* Fixed Long Jump powerup not working (timeleft issue not fixed) (halflife issue [[#1857|https://github.com/ValveSoftware/halflife/issues/1857]])
+
+### Maps
+* Fixed "Temporal paradox" Xen map displaying a map title (halflife issue [[#963|https://github.com/ValveSoftware/halflife/issues/963]])
+* Fixed Pit Worm's Nest boss death script unlocking the bridge too soon, which could cause players to get stuck with no way to progress (halflife issue [[#3043|https://github.com/ValveSoftware/halflife/issues/3043]])
+
+### Monsters
+
+* Fixed friendly grunts using wrong death sound filenames (thanks hammermaps) (halflife issue [[#3036|https://github.com/ValveSoftware/halflife/issues/3036]])
+* Fixed Shock Troopers not playing death sounds (halflife issue [[#3037|https://github.com/ValveSoftware/halflife/issues/3037]])
+* Fixed Voltigores not playing death sounds (halflife issue [[#3039|https://github.com/ValveSoftware/halflife/issues/3039]])
+* Fixed Voltigore not saving its charge beams (halflife issue [[#3049|https://github.com/ValveSoftware/halflife/issues/3049]])
+* Fixed Voltigore not saving its charged bolt attack correctly (halflife issue [[#3050|https://github.com/ValveSoftware/halflife/issues/3050]])
+* Fixed repel monster entities precaching & spawning wrong entities (halflife issue [[#3052|https://github.com/ValveSoftware/halflife/issues/3052]])
+* Fixed Pit Drone not using third alert sound (halflife issue [[#3053|https://github.com/ValveSoftware/halflife/issues/3053]])
 
 Not fixed:
 * https://github.com/ValveSoftware/halflife/issues/1589: Going to need to compare sdk with op4 for this
