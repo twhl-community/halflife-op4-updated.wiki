@@ -1,5 +1,10 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
+## Changes in V1.0.0 Alpha 002
+
+* Fixed Pipe Wrench secondary attack delay being 1 second instead of 0.1 seconds (not in vanilla Op4) (Resolves [[#17|https://github.com/Solokiller/halflife-op4-updated/issues/17]])
+
+
 ## Changes in V1.0.0 Alpha 001
 
 All changes from Half-Life Updated up until Beta 4 are included: https://github.com/Solokiller/halflife-updated/wiki/Changelog
