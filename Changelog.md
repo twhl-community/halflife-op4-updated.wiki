@@ -11,6 +11,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 * Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
 * Use override specifier where needed (clang-tidy modernize-use-override)
+* Removed workarounds for conflicts between server & client code
 
 ## Changes in V1.0.0 Alpha 001
 
