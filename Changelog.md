@@ -5,7 +5,8 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * Fixed Pipe Wrench secondary attack delay being 1 second instead of 0.1 seconds (not in vanilla Op4) (Resolves [[#17|https://github.com/Solokiller/halflife-op4-updated/issues/17]]) (Thanks OpenRift412)
 * Fixed scientists changing heads when healing player (not in vanilla) (Thanks OpenRift412)
 * Refactored hud color usage to use RGB_YELLOWISH & RGB_HUD_COLOR constants
-* Remove unnecessary sequence change in spore grenade (halflife issue [[#3074|https://github.com/ValveSoftware/halflife/issues/3074]])
+* Removed unnecessary sequence change in spore grenade (halflife issue [[#3074|https://github.com/ValveSoftware/halflife/issues/3074]])
+* Fixed LD and HD Revolver models not playing the reload sound (halflife issue [[2351|https://github.com/ValveSoftware/halflife/issues/2351]])
 
 ### Code cleanup
 
