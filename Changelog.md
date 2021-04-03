@@ -1,6 +1,6 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
-## Changes in V1.0.0 Alpha 002
+## Changes in V1.0.0 Beta 001
 
 * Fixed Pipe Wrench secondary attack delay being 1 second instead of 0.1 seconds (not in vanilla Op4) (Resolves [[#17|https://github.com/Solokiller/halflife-op4-updated/issues/17]]) (Thanks OpenRift412)
 * Fixed scientists changing heads when healing player (not in vanilla) (Thanks OpenRift412)
@@ -10,8 +10,8 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ### Code cleanup
 
-* Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
-* Use override specifier where needed (clang-tidy modernize-use-override)
+* Removed void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
+* Used override specifier where needed (clang-tidy modernize-use-override)
 * Removed workarounds for conflicts between server & client code
 
 ## Changes in V1.0.0 Alpha 001
