@@ -1,5 +1,9 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
+## Changes in V1.0.0 Beta 002
+
+* Updated Linux Makefiles to include all Opposing Force files
+
 ## Changes in V1.0.0 Beta 001
 
 All changes from Half-Life Updated up until Beta 5 are included: https://github.com/Solokiller/halflife-updated/wiki/Changelog
