@@ -2,6 +2,8 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ## Changes in V1.0.0 Beta 002
 
+All changes from Half-Life Updated up until Beta 6 are included: https://github.com/SamVanheer/halflife-updated/wiki/Changelog#changes-in-v100-beta-006
+
 * Updated Linux Makefiles to include all Opposing Force files
 
 ## Changes in V1.0.0 Beta 001
