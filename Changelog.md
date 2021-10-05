@@ -8,6 +8,8 @@ Note: this beta has not been released yet
 * Fixed uses of bool in rope code that should be BOOL [#30](https://github.com/SamVanheer/halflife-op4-updated/issues/30)
 * Fixed "suspicious" keyvalue not being saved (makes certain friendly NPCs hostile) [#31](https://github.com/SamVanheer/halflife-op4-updated/issues/31)
 * Fixed cleansuit scientist using wrong skill value for health [#32](https://github.com/SamVanheer/halflife-op4-updated/issues/32)
+* Fixed cleansuit scientist using wrong skill value to heal characters [#33](https://github.com/SamVanheer/halflife-op4-updated/issues/33)
+    * Note: cleansuit scientists in vanilla Opposing Force cannot heal characters
 
 ## Changes in V1.0.0 Beta 002
 
