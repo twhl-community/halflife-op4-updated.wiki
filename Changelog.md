@@ -6,6 +6,7 @@ Note: this beta has not been released yet
 
 * Fixed incorrect header include guard in CRopeSample.h [#29](https://github.com/SamVanheer/halflife-op4-updated/issues/29)
 * Fixed uses of bool in rope code that should be BOOL [#30](https://github.com/SamVanheer/halflife-op4-updated/issues/30)
+* Fixed "suspicious" keyvalue not being saved (makes certain friendly NPCs hostile) [#31](https://github.com/SamVanheer/halflife-op4-updated/issues/31)
 
 ## Changes in V1.0.0 Beta 002
 
