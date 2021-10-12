@@ -10,6 +10,7 @@ Note: this beta has not been released yet
 * Fixed cleansuit scientist using wrong skill value for health [#32](https://github.com/SamVanheer/halflife-op4-updated/issues/32)
 * Fixed cleansuit scientist using wrong skill value to heal characters [#33](https://github.com/SamVanheer/halflife-op4-updated/issues/33)
     * Note: cleansuit scientists in vanilla Opposing Force cannot heal characters
+* Added missing hud item color checks for when night vision is on
 
 ## Changes in V1.0.0 Beta 002
 
