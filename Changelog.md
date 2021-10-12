@@ -11,7 +11,7 @@ Note: this beta has not been released yet
 * Fixed cleansuit scientist using wrong skill value to heal characters [#33](https://github.com/SamVanheer/halflife-op4-updated/issues/33)
     * Note: cleansuit scientists in vanilla Opposing Force cannot heal characters
 * Added missing hud item color checks for when night vision is on
-* Added missing autoaim update to Displacer
+* Added missing autoaim update to Displacer and Shock Rifle
 
 ## Changes in V1.0.0 Beta 002
 
