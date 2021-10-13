@@ -12,6 +12,7 @@ Note: this beta has not been released yet
     * Note: cleansuit scientists in vanilla Opposing Force cannot heal characters
 * Added missing hud item color checks for when night vision is on
 * Added missing autoaim update to Displacer and Shock Rifle
+* Fixed typo in Black Ops Osprey tail gib debris model
 
 ## Changes in V1.0.0 Beta 002
 
