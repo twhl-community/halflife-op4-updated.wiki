@@ -14,6 +14,9 @@ Note: this beta has not been released yet
 * Added missing autoaim update to Displacer and Shock Rifle
 * Fixed typo in Black Ops Osprey tail gib debris model
 * Made cleansuit scientist smell carcasses, meat and garbage like regular scientists
+* Fixed COFSquadTalkMonster not chaining save data to COFAllyMonster
+* Removed incorrect precache calls from medic grunt
+* Disabled ally grunt player kicking behavior
 
 ## Changes in V1.0.0 Beta 002
 
