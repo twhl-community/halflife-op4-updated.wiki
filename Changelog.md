@@ -17,6 +17,7 @@ Note: this beta has not been released yet
 * Fixed COFSquadTalkMonster not chaining save data to COFAllyMonster
 * Removed incorrect precache calls from medic grunt
 * Disabled ally grunt player kicking behavior
+* Removed incorrect class scope specifier
 
 ## Changes in V1.0.0 Beta 002
 
