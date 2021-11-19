@@ -18,6 +18,7 @@ Note: this beta has not been released yet
 * Removed incorrect precache calls from medic grunt
 * Disabled ally grunt player kicking behavior
 * Removed incorrect class scope specifiers
+* Applied refactoring work done for Half-Life Updated to this project as well
 
 ## Changes in V1.0.0 Beta 002
 
