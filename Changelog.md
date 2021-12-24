@@ -19,6 +19,7 @@ Note: this beta has not been released yet
 * Disabled ally grunt player kicking behavior
 * Removed incorrect class scope specifiers
 * Applied refactoring work done for Half-Life Updated to this project as well
+* Fixed Knife not dealing correct damage amount [#35](https://github.com/SamVanheer/halflife-op4-updated/issues/35)
 
 ## Changes in V1.0.0 Beta 002
 
