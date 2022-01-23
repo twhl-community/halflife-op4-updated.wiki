@@ -7,6 +7,7 @@ Note: this beta has not been released yet.
 * Fixed CTF gamerules sending health value incorrectly [#36](https://github.com/SamVanheer/halflife-op4-updated/issues/36)
 * Fixed CTF jump pack item not playing sound when long jumping [#37](https://github.com/SamVanheer/halflife-op4-updated/issues/37)
 * Fixed CTF backpack not doubling clip size for most weapons [#38](https://github.com/SamVanheer/halflife-op4-updated/issues/38)
+* Fixed CTF backpack sound still playing when not giving ammo [#39](https://github.com/SamVanheer/halflife-op4-updated/issues/39)
 
 ## Changes in V1.0.0 Beta 003
 
