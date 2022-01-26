@@ -10,6 +10,7 @@ Note: this beta has not been released yet.
 * Fixed CTF backpack sound still playing when not giving ammo [#39](https://github.com/SamVanheer/halflife-op4-updated/issues/39)
 * Fixed CTF backpack powerup causing glitches with Shotgun and Spore Launcher reload (halflife issue [#3234](https://github.com/ValveSoftware/halflife/issues/3234))
 * Fixed M249 belt body not syncing between client and server (halflife issue [#3237](https://github.com/ValveSoftware/halflife/issues/3237))
+* Fixed FOV being set to 90 when first spawning in CTF gamemode [#40](https://github.com/SamVanheer/halflife-op4-updated/issues/40)
 
 ## Changes in V1.0.0 Beta 003
 
