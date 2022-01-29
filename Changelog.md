@@ -12,6 +12,7 @@ Note: this beta has not been released yet.
 * Fixed M249 belt body not syncing between client and server (halflife issue [#3237](https://github.com/ValveSoftware/halflife/issues/3237))
 * Fixed FOV being set to 90 when first spawning in CTF gamemode [#40](https://github.com/SamVanheer/halflife-op4-updated/issues/40)
 * Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
+* Fixed VGUI1 scoreboard showing up at end of multiplayer games and when using togglescores command [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42)
 
 ## Changes in V1.0.0 Beta 003
 
