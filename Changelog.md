@@ -13,6 +13,7 @@ Note: this beta has not been released yet.
 * Fixed FOV being set to 90 when first spawning in CTF gamemode [#40](https://github.com/SamVanheer/halflife-op4-updated/issues/40)
 * Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
 * Fixed VGUI1 scoreboard showing up at end of multiplayer games and when using togglescores command [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42)
+* Fixed CTF post-game stats panel not showing up [#43](https://github.com/SamVanheer/halflife-op4-updated/issues/43)
 
 ## Changes in V1.0.0 Beta 003
 
