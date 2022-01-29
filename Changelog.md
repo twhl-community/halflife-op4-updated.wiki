@@ -14,6 +14,7 @@ Note: this beta has not been released yet.
 * Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
 * Fixed VGUI1 scoreboard showing up at end of multiplayer games and when using togglescores command [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42)
 * Fixed CTF post-game stats panel not showing up [#43](https://github.com/SamVanheer/halflife-op4-updated/issues/43)
+* Fixed stats panel not showing certain images [#44](https://github.com/SamVanheer/halflife-op4-updated/issues/44)
 
 ## Changes in V1.0.0 Beta 003
 
