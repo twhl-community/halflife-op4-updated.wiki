@@ -17,6 +17,7 @@ Note: this beta has not been released yet.
 * Fixed stats panel not showing certain images [#44](https://github.com/SamVanheer/halflife-op4-updated/issues/44)
 * Fixed incorrect strncpy [#45](https://github.com/SamVanheer/halflife-op4-updated/issues/45)
 * Added missing options to Create Server Game tab [#46](https://github.com/SamVanheer/halflife-op4-updated/issues/46)
+* Fixed CTF scoreboard not showing player & team data [#47](https://github.com/SamVanheer/halflife-op4-updated/issues/47)
 
 ## Changes in V1.0.0 Beta 003
 
