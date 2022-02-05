@@ -20,6 +20,7 @@ Note: this beta has not been released yet.
 * Fixed CTF scoreboard not showing player & team data [#47](https://github.com/SamVanheer/halflife-op4-updated/issues/47)
 * Fixed player being invisible on first spawn in CTF gamemode [#48](https://github.com/SamVanheer/halflife-op4-updated/issues/48)
 * Fixed HUD scoreboard not working properly in CTF [#49](https://github.com/SamVanheer/halflife-op4-updated/issues/49)
+* Fixed player CTF team being reset [#50](https://github.com/SamVanheer/halflife-op4-updated/issues/50)
 
 ## Changes in V1.0.0 Beta 003
 
