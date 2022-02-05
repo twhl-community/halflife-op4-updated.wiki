@@ -23,6 +23,7 @@ Note: this beta has not been released yet.
 * Fixed player CTF team being reset [#50](https://github.com/SamVanheer/halflife-op4-updated/issues/50)
 * Fixed player info bar in CTF gamemode showing incorrect health for dead players (halflife issue [#3243](https://github.com/ValveSoftware/halflife/issues/3243))
 * Fixed HUD scoreboard not showing correct scores [#51](https://github.com/SamVanheer/halflife-op4-updated/issues/51)
+* Fixed Black Mesa team getting 10 points on flag pickup in CTF [#52](https://github.com/SamVanheer/halflife-op4-updated/issues/52)
 
 ## Changes in V1.0.0 Beta 003
 
