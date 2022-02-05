@@ -28,6 +28,7 @@ Note: this beta has not been released yet.
 * Fixed scoreboard not having button to return to stats window [#54](https://github.com/SamVanheer/halflife-op4-updated/issues/54)
 * Use correct colors for CTF teams on scoreboard [#55](https://github.com/SamVanheer/halflife-op4-updated/issues/55)
 * Fixed CTF time remaining text displaying on non-CTF maps (halflife issue [#842](https://github.com/ValveSoftware/halflife/issues/842))
+* Fixed VGUI1 menus using wrong border color [#56](https://github.com/SamVanheer/halflife-op4-updated/issues/56)
 
 ## Changes in V1.0.0 Beta 003
 
