@@ -25,6 +25,7 @@ Note: this beta has not been released yet.
 * Fixed HUD scoreboard not showing correct scores [#51](https://github.com/SamVanheer/halflife-op4-updated/issues/51)
 * Fixed Black Mesa team getting 10 points on flag pickup in CTF [#52](https://github.com/SamVanheer/halflife-op4-updated/issues/52)
 * Fixed scoreboard not initializing correctly based on gamemode [#53](https://github.com/SamVanheer/halflife-op4-updated/issues/53)
+* Fixed scoreboard not having button to return to stats window [#54](https://github.com/SamVanheer/halflife-op4-updated/issues/54)
 
 ## Changes in V1.0.0 Beta 003
 
