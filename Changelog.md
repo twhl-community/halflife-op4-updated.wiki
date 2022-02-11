@@ -26,12 +26,12 @@ Note: this beta has not been released yet.
 * Fixed Black Mesa team getting 10 points on flag pickup in CTF [#52](https://github.com/SamVanheer/halflife-op4-updated/issues/52)
 * Fixed VGUI1 menus using wrong border color [#56](https://github.com/SamVanheer/halflife-op4-updated/issues/56)
 * Fixed not being able to open team menu after closing it [#57](https://github.com/SamVanheer/halflife-op4-updated/issues/57)
-* Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
 * Fixed HUD scoreboard not working properly in CTF [#49](https://github.com/SamVanheer/halflife-op4-updated/issues/49) and [#51](https://github.com/SamVanheer/halflife-op4-updated/issues/51)
 * Fixed VGUI1 scoreboard not working properly [#43](https://github.com/SamVanheer/halflife-op4-updated/issues/43), [#44](https://github.com/SamVanheer/halflife-op4-updated/issues/44), [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42), [#47](https://github.com/SamVanheer/halflife-op4-updated/issues/47), [#53](https://github.com/SamVanheer/halflife-op4-updated/issues/53), [#54](https://github.com/SamVanheer/halflife-op4-updated/issues/54) and [#55](https://github.com/SamVanheer/halflife-op4-updated/issues/55)
 
 ### UX improvements
 
+* Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
 * Added missing options to Create Server Game tab [#46](https://github.com/SamVanheer/halflife-op4-updated/issues/46)
 
 ## Changes in V1.0.0 Beta 003
