@@ -9,7 +9,6 @@ Note: this beta has not been released yet.
 * Fixed CTF backpack powerup causing glitches with Shotgun and Spore Launcher reload (halflife issue [#3234](https://github.com/ValveSoftware/halflife/issues/3234))
 * Fixed M249 belt body not syncing between client and server (halflife issue [#3237](https://github.com/ValveSoftware/halflife/issues/3237))
 * Fixed player info bar in CTF gamemode showing incorrect health for dead players (halflife issue [#3243](https://github.com/ValveSoftware/halflife/issues/3243))
-
 * Fixed CTF time remaining text displaying on non-CTF maps (halflife issue [#842](https://github.com/ValveSoftware/halflife/issues/842))
 * Fixed CTF gamerules sending health value incorrectly [#36](https://github.com/SamVanheer/halflife-op4-updated/issues/36)
 * Fixed CTF jump pack item not playing sound when long jumping [#37](https://github.com/SamVanheer/halflife-op4-updated/issues/37)
@@ -24,7 +23,6 @@ Note: this beta has not been released yet.
 * Fixed not being able to open team menu after closing it [#57](https://github.com/SamVanheer/halflife-op4-updated/issues/57)
 * Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
 * Fixed HUD scoreboard not working properly in CTF [#49](https://github.com/SamVanheer/halflife-op4-updated/issues/49) and [#51](https://github.com/SamVanheer/halflife-op4-updated/issues/51)
-
 * Fixed VGUI1 scoreboard not working properly [#43](https://github.com/SamVanheer/halflife-op4-updated/issues/43), [#44](https://github.com/SamVanheer/halflife-op4-updated/issues/44), [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42), [#47](https://github.com/SamVanheer/halflife-op4-updated/issues/47), [#53](https://github.com/SamVanheer/halflife-op4-updated/issues/53), [#54](https://github.com/SamVanheer/halflife-op4-updated/issues/54) and [#55](https://github.com/SamVanheer/halflife-op4-updated/issues/55)
 
 ### UX improvements
