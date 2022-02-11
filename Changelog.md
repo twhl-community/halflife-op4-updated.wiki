@@ -4,32 +4,32 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 Note: this beta has not been released yet.
 
+### Bug fixes
+
+* Fixed CTF backpack powerup causing glitches with Shotgun and Spore Launcher reload (halflife issue [#3234](https://github.com/ValveSoftware/halflife/issues/3234))
+* Fixed M249 belt body not syncing between client and server (halflife issue [#3237](https://github.com/ValveSoftware/halflife/issues/3237))
+* Fixed player info bar in CTF gamemode showing incorrect health for dead players (halflife issue [#3243](https://github.com/ValveSoftware/halflife/issues/3243))
+
+* Fixed CTF time remaining text displaying on non-CTF maps (halflife issue [#842](https://github.com/ValveSoftware/halflife/issues/842))
 * Fixed CTF gamerules sending health value incorrectly [#36](https://github.com/SamVanheer/halflife-op4-updated/issues/36)
 * Fixed CTF jump pack item not playing sound when long jumping [#37](https://github.com/SamVanheer/halflife-op4-updated/issues/37)
 * Fixed CTF backpack not doubling clip size for most weapons [#38](https://github.com/SamVanheer/halflife-op4-updated/issues/38)
 * Fixed CTF backpack sound still playing when not giving ammo [#39](https://github.com/SamVanheer/halflife-op4-updated/issues/39)
-* Fixed CTF backpack powerup causing glitches with Shotgun and Spore Launcher reload (halflife issue [#3234](https://github.com/ValveSoftware/halflife/issues/3234))
-* Fixed M249 belt body not syncing between client and server (halflife issue [#3237](https://github.com/ValveSoftware/halflife/issues/3237))
 * Fixed FOV being set to 90 when first spawning in CTF gamemode [#40](https://github.com/SamVanheer/halflife-op4-updated/issues/40)
-* Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
-* Fixed VGUI1 scoreboard showing up at end of multiplayer games and when using togglescores command [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42)
-* Fixed CTF post-game stats panel not showing up [#43](https://github.com/SamVanheer/halflife-op4-updated/issues/43)
-* Fixed stats panel not showing certain images [#44](https://github.com/SamVanheer/halflife-op4-updated/issues/44)
 * Fixed incorrect strncpy [#45](https://github.com/SamVanheer/halflife-op4-updated/issues/45)
-* Added missing options to Create Server Game tab [#46](https://github.com/SamVanheer/halflife-op4-updated/issues/46)
-* Fixed CTF scoreboard not showing player & team data [#47](https://github.com/SamVanheer/halflife-op4-updated/issues/47)
 * Fixed player being invisible on first spawn in CTF gamemode [#48](https://github.com/SamVanheer/halflife-op4-updated/issues/48)
-* Fixed HUD scoreboard not working properly in CTF [#49](https://github.com/SamVanheer/halflife-op4-updated/issues/49)
 * Fixed player CTF team being reset [#50](https://github.com/SamVanheer/halflife-op4-updated/issues/50)
-* Fixed player info bar in CTF gamemode showing incorrect health for dead players (halflife issue [#3243](https://github.com/ValveSoftware/halflife/issues/3243))
-* Fixed HUD scoreboard not showing correct scores [#51](https://github.com/SamVanheer/halflife-op4-updated/issues/51)
 * Fixed Black Mesa team getting 10 points on flag pickup in CTF [#52](https://github.com/SamVanheer/halflife-op4-updated/issues/52)
-* Fixed scoreboard not initializing correctly based on gamemode [#53](https://github.com/SamVanheer/halflife-op4-updated/issues/53)
-* Fixed scoreboard not having button to return to stats window [#54](https://github.com/SamVanheer/halflife-op4-updated/issues/54)
-* Use correct colors for CTF teams on scoreboard [#55](https://github.com/SamVanheer/halflife-op4-updated/issues/55)
-* Fixed CTF time remaining text displaying on non-CTF maps (halflife issue [#842](https://github.com/ValveSoftware/halflife/issues/842))
 * Fixed VGUI1 menus using wrong border color [#56](https://github.com/SamVanheer/halflife-op4-updated/issues/56)
 * Fixed not being able to open team menu after closing it [#57](https://github.com/SamVanheer/halflife-op4-updated/issues/57)
+* Added missing titles.txt entries for observer mode [#41](https://github.com/SamVanheer/halflife-op4-updated/issues/41)
+* Fixed HUD scoreboard not working properly in CTF [#49](https://github.com/SamVanheer/halflife-op4-updated/issues/49) and [#51](https://github.com/SamVanheer/halflife-op4-updated/issues/51)
+
+* Fixed VGUI1 scoreboard not working properly [#43](https://github.com/SamVanheer/halflife-op4-updated/issues/43), [#44](https://github.com/SamVanheer/halflife-op4-updated/issues/44), [#42](https://github.com/SamVanheer/halflife-op4-updated/issues/42), [#47](https://github.com/SamVanheer/halflife-op4-updated/issues/47), [#53](https://github.com/SamVanheer/halflife-op4-updated/issues/53), [#54](https://github.com/SamVanheer/halflife-op4-updated/issues/54) and [#55](https://github.com/SamVanheer/halflife-op4-updated/issues/55)
+
+### UX improvements
+
+* Added missing options to Create Server Game tab [#46](https://github.com/SamVanheer/halflife-op4-updated/issues/46)
 
 ## Changes in V1.0.0 Beta 003
 
