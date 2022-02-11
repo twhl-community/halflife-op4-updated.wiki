@@ -6,10 +6,15 @@ Note: this beta has not been released yet.
 
 ### Bug fixes
 
+#### Bugs that exist in Steam Opposing Force:
+
 * Fixed CTF backpack powerup causing glitches with Shotgun and Spore Launcher reload (halflife issue [#3234](https://github.com/ValveSoftware/halflife/issues/3234))
 * Fixed M249 belt body not syncing between client and server (halflife issue [#3237](https://github.com/ValveSoftware/halflife/issues/3237))
 * Fixed player info bar in CTF gamemode showing incorrect health for dead players (halflife issue [#3243](https://github.com/ValveSoftware/halflife/issues/3243))
 * Fixed CTF time remaining text displaying on non-CTF maps (halflife issue [#842](https://github.com/ValveSoftware/halflife/issues/842))
+
+#### Bugs that only existed in this project
+
 * Fixed CTF gamerules sending health value incorrectly [#36](https://github.com/SamVanheer/halflife-op4-updated/issues/36)
 * Fixed CTF jump pack item not playing sound when long jumping [#37](https://github.com/SamVanheer/halflife-op4-updated/issues/37)
 * Fixed CTF backpack not doubling clip size for most weapons [#38](https://github.com/SamVanheer/halflife-op4-updated/issues/38)
