@@ -2,8 +2,6 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ## Changes in V1.0.0 Beta 004
 
-Note: this beta has not been released yet.
-
 ### Bug fixes
 
 #### Bugs that exist in Steam Opposing Force:
