@@ -1,5 +1,11 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
+## Changes in V1.0.0 Beta 005
+
+Note: this beta has not been released yet.
+
+* Show pickup icons in HUD for all weapons (halflife issue [#3137](https://github.com/ValveSoftware/halflife/issues/3137))
+
 ## Changes in V1.0.0 Beta 004
 
 ### Bug fixes
