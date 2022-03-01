@@ -5,6 +5,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 Note: this beta has not been released yet.
 
 * Show pickup icons in HUD for all weapons (halflife issue [#3137](https://github.com/ValveSoftware/halflife/issues/3137))
+* Fixed game crashing when loading singleplayer map due to null scoreboard pointer [#59](https://github.com/SamVanheer/halflife-op4-updated/issues/59)
 
 ## Changes in V1.0.0 Beta 004
 
