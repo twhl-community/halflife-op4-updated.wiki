@@ -7,6 +7,7 @@ Note: this beta has not been released yet.
 * Show pickup icons in HUD for all weapons (halflife issue [#3137](https://github.com/ValveSoftware/halflife/issues/3137))
 * Fixed game crashing when loading singleplayer map due to null scoreboard pointer [#59](https://github.com/SamVanheer/halflife-op4-updated/issues/59)
 * Fixed pipe wrench big swing attack not cancelling when the wrench is unequipped (halflife issue [#3253](https://github.com/ValveSoftware/halflife/issues/3253))
+* Fixed player saytext color being incorrect in deathmatch games [#60](https://github.com/SamVanheer/halflife-op4-updated/issues/60)
 
 ## Changes in V1.0.0 Beta 004
 
