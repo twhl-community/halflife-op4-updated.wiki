@@ -10,6 +10,7 @@ Note: this beta has not been released yet.
 * Fixed player saytext color being incorrect in deathmatch games [#60](https://github.com/SamVanheer/halflife-op4-updated/issues/60)
 * Fixed FL_FAKECLIENT flag being cleared in some places (halflife issue [#3256](https://github.com/ValveSoftware/halflife/issues/3256))
 * Fixed TeamInfo message being sent to wrong player when initializing player hud in CTF gamemode [#61](https://github.com/SamVanheer/halflife-op4-updated/issues/61)
+* Fixed Black Ops Osprey not interpolating (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228))
 
 ## Changes in V1.0.0 Beta 004
 
