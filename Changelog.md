@@ -10,7 +10,7 @@ Note: this beta has not been released yet.
 * Fixed Black Ops Osprey teleporting to world origin if it isn't moving at all (halflife issue [#3260](https://github.com/ValveSoftware/halflife/issues/3260))
 * Fixed Black Ops Osprey not firing trigger targets Resolves (halflife issue [#3261](https://github.com/ValveSoftware/halflife/issues/3261))
 * Fixed Black Ops Apache not firing trigger targets (halflife issue [#3262](https://github.com/ValveSoftware/halflife/issues/3262))
-* Fixed Otis Using Barney Voice Lines [#62](https://github.com/SamVanheer/halflife-op4-updated/issues/62)
+* Fixed Otis Using Barney Voice Lines [#62](https://github.com/SamVanheer/halflife-op4-updated/issues/62) (Thanks OpenRift412)
 
 ## Changes in V1.0.0 Beta 005
 
