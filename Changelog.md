@@ -1,6 +1,6 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
-## Changes in V1.0.0 Beta 005
+## Changes in V1.0.0 Beta 006
 
 Note: this beta has not been released yet.
 
