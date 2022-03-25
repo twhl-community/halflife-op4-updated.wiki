@@ -106,4 +106,4 @@ TODO: add beta 006 changes when it has released.
 ### Maps
 * Fixed "Temporal paradox" Xen map displaying a map title (halflife issue [#963](https://github.com/ValveSoftware/halflife/issues/963))
 * Fixed Pit Worm's Nest boss death script unlocking the bridge too soon, which could cause players to get stuck with no way to progress (halflife issue [#3043](https://github.com/ValveSoftware/halflife/issues/3043))
-* Fixed LD and HD Revolver models not playing the reload sound (halflife issue [2351](https://github.com/ValveSoftware/halflife/issues/2351))
+* Fixed LD and HD Revolver models not playing the reload sound (halflife issue [#2351](https://github.com/ValveSoftware/halflife/issues/2351))
