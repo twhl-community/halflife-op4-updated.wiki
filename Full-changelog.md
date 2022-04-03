@@ -4,8 +4,6 @@ Fixes for bugs introduced in beta builds are not included in this list.
 
 See the full changelog for Half-Life Updated for changes shared with the base game: https://github.com/SamVanheer/halflife-updated/wiki/Full-changelog
 
-TODO: add beta 006 changes when it has released.
-
 ## Weapons
 
 * Fixed bugs causing zoomed in weapons to restore player state incorrectly (halflife issues [#3044](https://github.com/ValveSoftware/halflife/issues/3044) and [#3045](https://github.com/ValveSoftware/halflife/issues/3045))
@@ -78,6 +76,11 @@ TODO: add beta 006 changes when it has released.
     * Note: cleansuit scientists in vanilla Opposing Force cannot heal characters
 * Made cleansuit scientist smell carcasses, meat and garbage like regular scientists
 * Fixed Black Ops Osprey not interpolating (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228))
+* Fixed Black Ops Osprey crashing if it has no valid target (halflife issue [#3259](https://github.com/ValveSoftware/halflife/issues/3259))
+* Fixed Black Ops Osprey teleporting to world origin if it isn't moving at all (halflife issue [#3260](https://github.com/ValveSoftware/halflife/issues/3260))
+* Fixed Black Ops Osprey not firing trigger targets Resolves (halflife issue [#3261](https://github.com/ValveSoftware/halflife/issues/3261))
+* Fixed Black Ops Osprey engine damage effects showing on wrong engine (halflife issue [#3263](https://github.com/ValveSoftware/halflife/issues/3263))
+* Fixed Black Ops Apache not firing trigger targets (halflife issue [#3262](https://github.com/ValveSoftware/halflife/issues/3262))
 
 ## User Interface
 
