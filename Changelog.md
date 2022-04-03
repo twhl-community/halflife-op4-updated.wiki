@@ -2,8 +2,6 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ## Changes in V1.0.0 Beta 006
 
-Note: this beta has not been released yet.
-
 ### Bug fixes
 
 * Fixed Black Ops Osprey crashing if it has no valid target (halflife issue [#3259](https://github.com/ValveSoftware/halflife/issues/3259))
