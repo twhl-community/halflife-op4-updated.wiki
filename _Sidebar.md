@@ -2,3 +2,4 @@
 * [Changelog](https://github.com/SamVanheer/halflife-op4-updated/Changelog)
 * [Full changelog](https://github.com/SamVanheer/halflife-op4-updated/Full-changelog)
 * [Installation instructions](https://github.com/SamVanheer/halflife-updated/wiki/Instructions)
+* [Extracting the relationship table](https://github.com/SamVanheer/halflife-op4-updated/wiki/Extracting-the-relationship-table)
