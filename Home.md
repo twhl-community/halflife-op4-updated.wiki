@@ -1,1 +1,1 @@
-See the [wiki for Half-Life Updated](https://github.com/SamVanheer/halflife-updated/wiki) for more information.
+See the [Half-Life Updated wiki](https://github.com/SamVanheer/halflife-updated/wiki) for more information.
