@@ -1,1 +1,0 @@
-See this page for instructions on installing the mod: https://github.com/SamVanheer/halflife-updated/wiki/Instructions
