@@ -1,5 +1,13 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
+## Changes in V1.0.0 Beta 007
+
+Note: this beta has not been released yet.
+
+### Bug fixes
+
+* Fixed not being able to open team menu after a full CTF round has been played [#63](https://github.com/SamVanheer/halflife-op4-updated/issues/63)
+
 ## Changes in V1.0.0 Beta 006
 
 ### Bug fixes
