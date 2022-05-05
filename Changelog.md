@@ -7,6 +7,7 @@ Note: this beta has not been released yet.
 ### Bug fixes
 
 * Fixed not being able to open team menu after a full CTF round has been played [#63](https://github.com/SamVanheer/halflife-op4-updated/issues/63)
+* Fixed npc_gonome trying to play non-existent sounds [#64](https://github.com/SamVanheer/halflife-op4-updated/issues/64)
 * Fixed monster_tentacle missing spawnflag 64 (different model option) [#65](https://github.com/SamVanheer/halflife-op4-updated/issues/65) (Thanks malortie)
 
 ## Changes in V1.0.0 Beta 006
