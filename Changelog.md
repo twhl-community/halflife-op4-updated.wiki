@@ -1,5 +1,11 @@
 Many changes have been made since 2019. All changes made after [[this|https://github.com/Solokiller/halflife-op4/commit/0acdeaea6c27c6b3e1f0ef458f58b98925bc201b]] commit are new.
 
+## Changes in V1.0.0 Beta 008
+
+### Bug fixes
+
+* Fixed typo in shephard player model name [#66](https://github.com/SamVanheer/halflife-op4-updated/issues/66)
+
 ## Changes in V1.0.0 Beta 007
 
 ### Bug fixes
