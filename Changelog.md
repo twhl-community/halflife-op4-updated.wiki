@@ -7,6 +7,8 @@ Note: this beta has not been released yet.
 ### Bug fixes
 
 * Fixed typo in shephard player model name [#66](https://github.com/SamVanheer/halflife-op4-updated/issues/66)
+* Fixed clients not getting ScoreInfo message for new players immediately in CTF [#67](https://github.com/SamVanheer/halflife-op4-updated/issues/67)
+* Fixed crashes when GetClientColor returns null in CTF [#68](https://github.com/SamVanheer/halflife-op4-updated/issues/68)
 
 ## Changes in V1.0.0 Beta 007
 
