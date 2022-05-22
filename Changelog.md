@@ -7,6 +7,7 @@ Note: this beta has not been released yet.
 ### Bug fixes
 
 * Fixed Gonome calculating gut throw direction incorrectly [#69](https://github.com/SamVanheer/halflife-op4-updated/issues/69) (Thanks orav104)
+* Fixed tentacle height values being incorrect for Opposing Force [#70](https://github.com/SamVanheer/halflife-op4-updated/issues/70)
 
 ## Changes in V1.0.0 Beta 008
 
