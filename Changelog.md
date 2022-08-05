@@ -11,6 +11,9 @@ Note: this beta has not been released yet.
 * Fixed info_ctfspawn_pickup not being called info_ctfspawn_powerup [#71](https://github.com/SamVanheer/halflife-op4-updated/issues/71) (Thanks Suparsonik)
 * Changed Displacer room type from float to int
 
+* Project changes
+* Added `fgd/halflife-op4.fgd`
+
 ## Changes in V1.0.0 Beta 008
 
 ### Bug fixes
