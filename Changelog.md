@@ -8,6 +8,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * Fixed tentacle height values being incorrect for Opposing Force [#70](https://github.com/SamVanheer/halflife-op4-updated/issues/70)
 * Fixed info_ctfspawn_pickup not being called info_ctfspawn_powerup [#71](https://github.com/SamVanheer/halflife-op4-updated/issues/71) (Thanks Suparsonik)
 * Changed Displacer room type from float to int
+* Fixed human grunts being able to drop weapons in the intro map
 
 ### Project changes
 
