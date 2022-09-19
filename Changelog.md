@@ -11,6 +11,7 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 * Fixed Shock Trooper weapon body being set incorrectly, removed some unused constants
 * Fixed Engineer not shutting off his blow torch properly [#81](https://github.com/SamVanheer/halflife-op4-updated/issues/81) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Fixed NPC fired 556 and 762 bullets not creating bullet decals half the time (halflife issue [#383](https://github.com/ValveSoftware/halflife/issues/383) and Updated issue [#163](https://github.com/SamVanheer/halflife-updated/issues/163)) (Thanks [Ronin4862](https://github.com/Ronin4862) and [Matthaiks](https://github.com/Matthaiks))
+* Fixed domain errors in func_tank_of (halflife issue [#3303](https://github.com/ValveSoftware/halflife/issues/3303)) (Thanks pat and [a1batross](https://github.com/a1batross))
 
 ## Changes in V1.0.0 Beta 009
 
