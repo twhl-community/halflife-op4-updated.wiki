@@ -2,8 +2,6 @@ Many changes have been made since 2019. All changes made after [[this|https://gi
 
 ## Changes in V1.0.0 Beta 010
 
-> **Note**: this beta has not been released yet.
-
 ### Bug fixes
 
 * Fixed Shock Trooper health not matching original game [#74](https://github.com/SamVanheer/halflife-op4-updated/issues/74) (Thanks [Ronin4862](https://github.com/Ronin4862))
