@@ -8,6 +8,7 @@ See the full changelog for Half-Life Updated for changes shared with the base ga
 
 * Fixed bugs causing zoomed in weapons to restore player state incorrectly (halflife issues [#3044](https://github.com/ValveSoftware/halflife/issues/3044) and [#3045](https://github.com/ValveSoftware/halflife/issues/3045))
 * Play CTF backpack powerup sound at same volume for all weapons (halflife issue [#3051](https://github.com/ValveSoftware/halflife/issues/3051))
+* Fixed NPC fired 556 and 762 bullets not creating bullet decals half the time (halflife issue [#383](https://github.com/ValveSoftware/halflife/issues/383) and Updated issue [#163](https://github.com/SamVanheer/halflife-updated/issues/163))
 
 ### Knife
 
@@ -35,9 +36,17 @@ See the full changelog for Half-Life Updated for changes shared with the base ga
 
 * Fixed Desert Eagle using wrong time base for underwater attack check (halflife issue [#1042](https://github.com/ValveSoftware/halflife/issues/1042))
 
+### MP5
+
+* Fixed MP5 shooting animations sometimes playing a deploy animation [#78](https://github.com/SamVanheer/halflife-op4-updated/issues/78)
+
 ### Shotgun
 
 * Fixed CTF backpack powerup causing glitches with Shotgun reload (halflife issue [#3234](https://github.com/ValveSoftware/halflife/issues/3234))
+
+### Displacer
+
+* Changed Displacer room type from float to int
 
 ### Shock Rifle
 
@@ -82,6 +91,8 @@ See the full changelog for Half-Life Updated for changes shared with the base ga
 * Fixed Black Ops Osprey engine damage effects showing on wrong engine (halflife issue [#3263](https://github.com/ValveSoftware/halflife/issues/3263))
 * Fixed Black Ops Apache not firing trigger targets (halflife issue [#3262](https://github.com/ValveSoftware/halflife/issues/3262))
 * Fixed npc_gonome trying to play non-existent sounds [#64](https://github.com/SamVanheer/halflife-op4-updated/issues/64)
+* Fixed human grunts being able to drop weapons in the intro map
+* Fixed Engineer not shutting off his blow torch properly [#81](https://github.com/SamVanheer/halflife-op4-updated/issues/81)
 
 ## User Interface
 
@@ -98,6 +109,10 @@ See the full changelog for Half-Life Updated for changes shared with the base ga
 * Fixed CBaseEntity::Instance(entvars_t*) crashing the game if given a null pointer (halflife issue [#3056](https://github.com/ValveSoftware/halflife/issues/3056))
 * Fixed incorrect header include guard in CRopeSample.h [#29](https://github.com/SamVanheer/halflife-op4-updated/issues/29)
 * Fixed FL_FAKECLIENT flag being cleared in some places (halflife issue [#3256](https://github.com/ValveSoftware/halflife/issues/3256))
+
+## Project changes
+
+* Added `fgd/halflife-op4.fgd`
 
 ## Code cleanup
 
